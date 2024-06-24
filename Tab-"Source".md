@@ -41,7 +41,7 @@ The cylinder has a radius of 10 cm and a default height of 30 cm. Default discre
 ![image](https://github.com/VSZ2020/BremsstrahlungProtection/assets/62175152/dcb718d3-9eeb-4387-a41e-c6a2b7c083c0)
 
 
-# Point
+## Point
 The point source has no dimensions, so the parameter region for it is empty.
 
 # Source Material

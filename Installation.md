@@ -1,1 +1,1 @@
-Current version of BSP don't require installation. It works as portable program.
+Current version of BSP doesn't require installation. It works as portable program.

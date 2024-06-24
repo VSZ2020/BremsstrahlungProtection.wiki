@@ -12,7 +12,7 @@ To add new radionuclide click `Add` button. When mouse hover the radionuclide na
 
 *The order in which radionuclides are listed is not taken into account in the calculations.*
 
-# Source dimensions
+# Source Geometry
 Specifies the source geometry and calculation geometry. 
 
 ![image](https://github.com/VSZ2020/BremsstrahlungProtection/assets/62175152/e086d1d2-134b-409f-8670-4570b8c38592)
@@ -44,7 +44,7 @@ The cylinder has a radius of 10 cm and a default height of 30 cm. Default discre
 # Point
 The point source has no dimensions, so the parameter region for it is empty.
 
-# Source material
+# Source Material
 Specifies the source material from a list of available materials. When selected, a drop-down list opens. 
 
 ![image](https://github.com/VSZ2020/BremsstrahlungProtection/assets/62175152/ed5a5309-99ac-4c49-86e8-3f0c7822358c)

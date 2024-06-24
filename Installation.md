@@ -1,0 +1,1 @@
+Current version of BSP don't require installation. It works as portable program.

@@ -26,3 +26,11 @@ When specifying the location of the dose point, the radius of the cylinder must 
 - The direction of radiation is along the cylinder rotation axis.
 
 ![CylinderAxial - Manual](https://github.com/VSZ2020/BremsstrahlungProtection/assets/62175152/ca140d93-15b3-4c15-a925-8d6652eb5e16)
+
+# Point
+- Source is point like.
+
+- The dose point is at (x,y,z).
+
+![Point - Manual](https://github.com/VSZ2020/BremsstrahlungProtection/assets/62175152/80335f2c-9dd8-4998-88d8-27173c5d55fb)
+

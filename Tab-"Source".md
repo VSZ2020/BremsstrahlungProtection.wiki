@@ -21,7 +21,7 @@ The drop-down list contains the available calculation geometries:
 - [Parallelepiped](/VSZ2020/BremsstrahlungProtection/wiki/Geometry-schemes#parallelepiped);
 - [Cylinder Radial](/VSZ2020/BremsstrahlungProtection/wiki/Geometry-schemes#cylinder-radial);
 - [Cylinder Axial](/VSZ2020/BremsstrahlungProtection/wiki/Geometry-schemes#cylinder-axial);
-- Point.
+- [Point](/VSZ2020/BremsstrahlungProtection/wiki/Geometry-schemes#point).
 
 ## Rectangular parallelepiped
 Default dimensions of parallelepiped are 10x10x10 cm. Default discreteness is 100x100x100.

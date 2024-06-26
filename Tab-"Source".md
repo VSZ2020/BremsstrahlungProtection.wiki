@@ -18,9 +18,9 @@ Specifies the source geometry and calculation geometry.
 ![image](https://github.com/VSZ2020/BremsstrahlungProtection/assets/62175152/e086d1d2-134b-409f-8670-4570b8c38592)
 
 The drop-down list contains the available calculation geometries:
-- Rectangular parallelepiped;
-- Cylinder Radial;
-- Cylinder Axial;
+- [Parallelepiped](/VSZ2020/BremsstrahlungProtection/wiki/Geometry-schemes#parallelepiped);
+- [Cylinder Radial](/VSZ2020/BremsstrahlungProtection/wiki/Geometry-schemes#cylinder-radial);
+- [Cylinder Axial](/VSZ2020/BremsstrahlungProtection/wiki/Geometry-schemes#cylinder-axial);
 - Point.
 
 ## Rectangular parallelepiped

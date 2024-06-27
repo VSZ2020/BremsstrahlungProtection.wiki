@@ -1,6 +1,6 @@
-Contains a description of the layers of multi-layer protection.
+Contains a list of the layers of multi-layer protection.
 
-![image](https://github.com/VSZ2020/BremsstrahlungProtection/assets/62175152/dcc63a7c-c1cb-4a36-97ed-c77f47145078)
+![image](https://github.com/VSZ2020/BremsstrahlungProtection/assets/62175152/72ab19c0-6649-403c-a5af-6e3b3dfe3a67)
 
 # Add shield
 To add a new layer of protection you need to click on the ![image](https://github.com/VSZ2020/BremsstrahlungProtection/assets/62175152/ff7a3bb1-ad60-422b-b8f9-acee3ec1e3bd) button.
@@ -14,7 +14,7 @@ Firstly, select the protection layer from the table and press ![image](https://g
 
 ![image](https://github.com/VSZ2020/BremsstrahlungProtection/assets/62175152/cc976e71-530b-49e3-904f-aaf133508412)
 
-Change the material properties of interest. It is also possible to change the base material after clicking on the drop-down list. To cofirm changes press `Ok` button.
+Change the material properties of interest. It is also possible to change the base material after clicking on the drop-down list. To confirm changes press `Ok` button.
 
 # Remove shield
 To delete a protection layer, select it from the table and click ![image](https://github.com/VSZ2020/BremsstrahlungProtection/assets/62175152/b6e015fa-6f4c-4427-8b4d-fa7c91ba8645) button.

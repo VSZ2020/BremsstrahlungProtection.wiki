@@ -32,7 +32,7 @@ Contains additional parameters for calculation and output value.
 
 `Show partial dose rates` - includes display of dose rate for each energy group of quanta of bremsstrahlung.
 
-# Environmental material
+# Environment material
 ![image](https://github.com/VSZ2020/BremsstrahlungProtection/assets/62175152/55b28f3f-5e69-4a7b-85cd-fd5aeae85138)
 
 This function allows to set the environment material, which is then automatically taken into account in the calculation. The material is selected from the drop-down list. Upon changing the selected material, its effective atomic number and density are automatically inserted into the corresponding fields. The user can adjust the density and effective atomic number values of the environmental substance.

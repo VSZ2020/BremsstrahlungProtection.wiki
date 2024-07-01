@@ -3,11 +3,14 @@ Contains parameters to account for scattered radiation.
 ![image](https://github.com/VSZ2020/BremsstrahlungProtection/assets/62175152/02c2fc0e-9c78-4bae-a0b2-dfc48c7b1baa)
 
 `Include scattered radiation` - enabling or disabling of scattered radiation field accounting in the final value. The following section outlines the methodology for calculating the buildup factor for multilayer protection. 
+
+# Heterogeneous medium
 The `Heterogeneous medium` field is a drop-down list with methods for calculating the buildup factor for multilayer protection (heterogeneous). There are 3 methods available:
 - Broder method;
 - The Last layer method;
 - Weighted layer method.
 
+# Homogeneous medium
 The calculation of the buildup factor for multilayer protection is based on one of the selected methods of calculating the buildup factor for a single layer (heterogeneous medium). The are 3 method available:
 - Taylor method;
 - Geometric Progression method (MFP < 40);

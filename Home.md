@@ -28,3 +28,5 @@ To account for scattered radiation, the program implements two methods of calcul
    - [Tab Buildup](/VSZ2020/BremsstrahlungProtection/wiki/Tab-Buildup)
    - [Tab Output](/VSZ2020/BremsstrahlungProtection/wiki/Tab-Output)
 - [Geometry schemes](/VSZ2020/BremsstrahlungProtection/wiki/Geometry-schemes)
+- [Interpolation viewer](/VSZ2020/BremsstrahlungProtection/wiki/Interpolations-viewer)
+- [Radionuclides viewer](/VSZ2020/BremsstrahlungProtection/wiki/Radionuclides-viewer)

@@ -9,8 +9,8 @@ The user can select the type of dosimetric value to be calculated. It can be one
 - Ambient dose equivalent H*(10);
 - Air Kerma;
 - Exposure dose;
-- Individual dose equivalent Hp(10) (10 mm, for body surface);
-- Individual dose equivalent Hp(0.07) (0.07 mm, skin surface).
+- Personal dose equivalent Hp(10) (10 mm, for body surface);
+- Personal dose equivalent Hp(0.07) (0.07 mm, skin surface).
 
 The fundamental value that is calculated regardless of the selected dose type is the air kerma rate. Dose conversion factors from ICRP Publication 116 are used to convert from kerma in air to effective or equivalent dose. The coefficients from ICRP Publication 74 are used to transfer to the other dosimetric quantities.
 

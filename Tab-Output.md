@@ -25,8 +25,11 @@ The diagrams of dose point locations relative to the source are presented on the
 ![image](https://github.com/VSZ2020/BremsstrahlungProtection/assets/62175152/e0547bc2-a8b0-43f5-861c-9446e8a433b2)
 
 Contains additional parameters for calculation and output value. 
-`Number of decimal places' - limits the number of decimal places for output values.
+
+`Number of decimal places` - limits the number of decimal places for output values.
+
 `Turn off self-absorption` - disables the accounting for self-absorption of bremsstrahlung in the source material.
+
 `Show partial dose rates` - includes display of dose rate for each energy group of quanta of bremsstrahlung.
 
 # Environmental material

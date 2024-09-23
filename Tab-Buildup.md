@@ -21,4 +21,4 @@ It should be noted that there are two distinct varieties of the geometric progre
 
 > Please be advised that the improved method utilises extrapolated values of the fitting coefficients of the geometric progression formula.
 
-More details on the geometric progression method can be found in work of [Y. Harima, et al.](http://dx.doi.org/10.1080/18811248.1991.9731324) work.
+More details on the geometric progression method can be found in work of [Y. Harima, et al.](http://dx.doi.org/10.1080/18811248.1991.9731324).

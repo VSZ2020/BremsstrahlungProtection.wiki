@@ -28,7 +28,7 @@ When specifying the location of the dose point, the radius of the cylinder must 
 ![CylinderAxial - Manual](https://github.com/VSZ2020/BremsstrahlungProtection/assets/62175152/ca140d93-15b3-4c15-a925-8d6652eb5e16)
 
 # Point
-- Source is point like.
+- Source is point like. It's located at (0,0,0).
 
 - The dose point is at (x,y,z).
 
